@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/EscapeRoomApp/EscapeRoomApp.csproj" />
+  </Folder>
+  <Folder Name="/src/EscapeRoomWrapper/">
+    <Project Path="src/EscapeRoomWrapper/EscapeRoom_MSIX.csproj" />
+  </Folder>
+</Solution>

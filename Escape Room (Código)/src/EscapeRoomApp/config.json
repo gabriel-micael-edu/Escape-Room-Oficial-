@@ -1,0 +1,35 @@
+{
+  "MainGameTimeMinutes": 50,
+  "SecondChanceTimeMinutes": 15,
+  "MainPasswords": [
+    "rosa",
+    "azul",
+    "verde",
+    "amarelo",
+    "roxo",
+    "laranja"
+  ],
+  "SecondPasswords": [
+    "amarelo",
+    "roxo",
+    "laranja"
+  ],
+  "PenaltyMinutes": [
+    2,
+    3,
+    5
+  ],
+  "IntroVideoPath": "C:\\Escape Room\\intro.mp4",
+  "SuccessVideoPath": "C:\\Escape Room\\sucesso.mp4",
+  "FailureVideoPath": "C:\\Escape Room\\falha.mp4",
+  "GloriaFevreImagePath": "C:\\Escape Room\\Professora Gloria Roussin inagura pr\u00E9dio da FEVRE.jpeg",
+  "GloriaSavioImagePath": "C:\\Escape Room\\Professora Gloria Roussin e S\u00E1vio Gama.jpeg",
+  "GloriaBeatrizImagePath": "C:\\Escape Room\\Professora Gl\u00F3ria Roussin (Na Funda\u00E7\u00E3o Beatriz Gama).jpeg",
+  "MenuArvoreImagePath": "C:\\Escape Room\\Assets\\arvore_laptop.png",
+  "MenuTituloImagePath": "C:\\Escape Room\\Assets\\titulo_pibid.png",
+  "MenuIfrjImagePath": "C:\\Escape Room\\Assets\\logo_ifrj.png",
+  "MenuPibidImagePath": "C:\\Escape Room\\Assets\\logo_pibid.png",
+  "MainGameTargetWins": 3,
+  "EnableSecondChance": true,
+  "SecondChanceTargetWins": 1
+}

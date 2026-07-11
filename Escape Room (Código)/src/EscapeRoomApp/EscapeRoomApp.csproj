@@ -1,0 +1,33 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <LangVersion>preview</LangVersion>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <ApplicationIcon>Assets\icon.ico</ApplicationIcon>
+    <IncludeNativeLibrariesForSelfExtract>true</IncludeNativeLibrariesForSelfExtract>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <Optimize>true</Optimize>
+  </PropertyGroup>
+  
+  <ItemGroup>
+    <Resource Include="Assets\*.ico" />
+    <EmbeddedResource Include="intro.mp4" />
+    <EmbeddedResource Include="sucesso.mp4" />
+    <EmbeddedResource Include="falha.mp4" />
+    <EmbeddedResource Include="Professora Gloria Roussin e Sávio Gama.jpeg" />
+    <EmbeddedResource Include="Professora Gloria Roussin inagura prédio da FEVRE.jpeg" />
+    <EmbeddedResource Include="Professora Glória Roussin (Na Fundação Beatriz Gama).jpeg" />
+    <EmbeddedResource Include="Assets\arvore_laptop.png" />
+    <EmbeddedResource Include="logo_ifrj_volta_redonda_png.png" />
+    <EmbeddedResource Include="PIBID (LOGO).png" />
+    <EmbeddedResource Include="capes.png" />
+    <EmbeddedResource Include="Cabeçalho Google Forms.png" />
+    <EmbeddedResource Include="Assets\titulo_pibid.png" />
+  </ItemGroup>
+
+</Project>
